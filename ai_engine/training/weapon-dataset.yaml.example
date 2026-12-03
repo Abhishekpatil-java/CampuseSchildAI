@@ -1,0 +1,13 @@
+# Copy outside source control and point to a separately labeled, authorized dataset.
+path: C:/path/to/authorized-campus-weapon-object-dataset
+train: images/train
+val: images/val
+test: images/test
+
+# Class names and order must exactly match YOLO label IDs.
+# Supported inference labels map to possible-object candidates, never confirmed threats.
+names:
+  0: gun
+  1: explosion
+  2: grenade
+  3: knife

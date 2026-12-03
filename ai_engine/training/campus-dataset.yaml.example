@@ -1,0 +1,12 @@
+# Copy this template outside source control and point it at an authorized, labeled dataset.
+# Keep camera feeds, image frames, labels, and exports out of Git.
+path: C:/path/to/authorized-campus-dataset
+train: images/train
+val: images/val
+test: images/test
+
+# YOLO label files live beside images under labels/{train,val,test}.
+# Class order must match the class IDs in every label file.
+names:
+  0: fire
+  1: smoke
